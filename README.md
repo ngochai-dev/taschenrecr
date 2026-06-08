@@ -1,8 +1,4 @@
-Einfacher Java‑Taschenrechner
-Dies ist ein sehr einfaches Java‑Projekt für Anfänger.
-Das Programm kann Addieren, Subtrahieren, Multiplizieren und Dividieren.
-Die Eingabe erfolgt über das Terminal.
----
+
 🔧 Was das Programm macht
 • Zwei Zahlen eingeben
 • Rechenart auswählen
